@@ -1,0 +1,10 @@
+{
+  "name": "voxscribe-ai",
+  "private": true,
+  "scripts": {
+    "dev": "",
+    "build": ""
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
