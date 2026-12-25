@@ -11,6 +11,8 @@ RUN pip install --no-cache-dir -r /app/requirements.txt
 
 COPY shared/ /app/shared/
 COPY dispatcher/app/ /app/app/
+COPY backend/app/core/ /app/app/core/
+COPY backend/app/db/ /app/app/db/
 
 EXPOSE 8080
 

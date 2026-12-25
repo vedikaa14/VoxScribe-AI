@@ -20,3 +20,19 @@ frontend/.firebase/
 htmlcov/
 .DS_Store
 Thumbs.db
+
+# Local development files
+cloud-sql-proxy*.exe
+backend/uvicorn-debug.log
+worker/app/main.py.backup
+
+# Legacy Streamlit files
+audio.py
+main.py
+packages.txt
+requirements.txt
+ui.py.streamlit/
+
+ui.py
+
+.streamlit/

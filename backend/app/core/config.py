@@ -27,6 +27,8 @@ class Settings:
         ).split(",")
         if mime_type.strip()
     )
+    gcp_project_id: str = os.getenv("GCP_PROJECT_ID", "voxscribe-ai")
+    pubsub_topic: str = os.getenv("PUBSUB_TOPIC", "video-processing")
 
 
 settings = Settings()
